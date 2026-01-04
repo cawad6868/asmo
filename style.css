@@ -1,0 +1,226 @@
+:root{
+    primiry(#cd0102)
+    secondy rgb (63,63,66);
+}
+
+*{
+   padding:0;
+   margin: 0;
+   box-sizing: border-box;
+}
+
+.body{
+    font-family: sans-serif;
+    color: black;
+}
+
+/* ===== Header & Nav ===== */
+.logo-brand{
+    width: 100%;
+    height: auto;
+    background-color: #cd0102;
+    align-items: center;
+}
+
+.container{
+    background-color: #cd0102;
+    align-items: center;
+}
+
+.list{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    padding: 10px 10px 10px 300px;
+}
+
+.list li a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+
+/* ===== Hero Section ===== */
+.mahad img{
+    width: 500px;
+    height: 350px;
+    padding: 0 1px 0 0px;
+}
+
+.mahad{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-gap: 1px;
+    padding: 10px;
+}
+
+.heading{
+    padding: 65px 150px 0 1px;
+}
+
+/* ===== Gallery ===== */
+.lax{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    padding: 1px 0 0 20px;
+    grid-gap: 1.5rem;
+}
+
+.lax img{
+    width: 200px;
+    height: 200px;
+}
+
+.lax div h3{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-seri5;
+}
+
+/* ===== Text ===== */
+.laf{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #cd0102;
+    text-align: center;
+}
+
+/* ===== Logo ===== */
+.logo{
+    background-color: #cd0102;
+    width: 100%;
+    height: auto;
+    padding: 10px;
+}
+
+#kaliged{
+    background-color:rgb(63,63,66);
+    color: white;
+    padding: 7px;
+    font-size: 15px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* ===== Form Section ===== */
+.shax-sare{
+    background-color:rgb(63,63,66);
+    color: white;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.shax{
+    margin: 10px;
+}
+
+.shax input{
+    padding: 5px;
+    margin: 10px;
+    border-radius: 6px;
+    border: solid black;
+}
+
+.shax button{
+    padding: 5px 15px;
+    color: white;
+    background-color: blue;
+    margin: 10px 20px 0 15px;
+}
+
+/* ===== Footer ===== */
+.lasti{
+    padding: 40px;
+    margin: 15px;
+}
+
+.lasti p{
+    margin: 15px;
+}
+
+/* =========================
+   RESPONSIVE (Mobile = Laptop Style)
+   ========================= */
+@media (max-width: 576px){
+
+    /* menu */
+    .list{
+        padding: 6px;
+        gap: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .list li a{
+        font-size: 12px;
+    }
+
+    /* hero */
+    .mahad{
+        grid-template-columns: repeat(2,1fr);
+        padding: 6px;
+        grid-gap: 6px;
+    }
+
+    .mahad img{
+        width: 90%;
+        height: auto;
+    }
+
+    .heading{
+        padding: 10px;
+    }
+
+    .heading h1{
+        font-size: 18px;
+    }
+
+    .heading p{
+        font-size: 13px;
+        margin-top: 5px;
+    }
+
+    /* gallery */
+    .lax{
+        grid-template-columns: repeat(2,1fr);
+        padding: 6px;
+        gap: 10px;
+    }
+
+    .lax img{
+        width: 90%;
+        height: auto;
+    }
+
+    .lax div h3{
+        font-size: 14px;
+    }
+
+    /* form */
+    .shax-sare{
+        grid-template-columns: repeat(3,1fr);
+    }
+
+    .shax{
+        margin: 5px;
+    }
+
+    .shax input{
+        padding: 4px;
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    .shax button{
+        padding: 4px 8px;
+        font-size: 12px;
+        margin: 5px;
+    }
+
+    /* footer */
+    .lasti{
+        padding: 10px;
+        margin: 5px;
+    }
+
+    .lasti p{
+        font-size: 12px;
+        margin: 6px;
+    }
+}
